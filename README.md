@@ -1,4 +1,4 @@
-# Solana Long-Tail Survival & Narrative Radar
+# GeckoPulse — Solana Long-Tail Survival & Narrative Radar
 
 > **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
 
