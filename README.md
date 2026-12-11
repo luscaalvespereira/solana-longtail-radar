@@ -1,20 +1,68 @@
 # GeckoPulse — Solana Long-Tail Survival & Narrative Radar
 
-> **Data by CoinGecko API** | Hackathon Long Tail (CoinGecko API x Superteam Solana)
+> **Data by CoinGecko API** | Long Tail — CoinGecko API × Superteam Solana Hackathon
 
-## Descricao
-Radar analitico de sobrevivencia de tokens (7/30 dias) e rotacao de narrativas (AI, DePIN, RWA, Payments) na rede Solana usando dados on-chain da CoinGecko API.
+[English](#english) • [Español](#español) • [Português Brasileiro](#português-brasileiro)
 
-## O que e novo desde 01/12/2026
-- Projeto criado integralmente para o Hackathon Long Tail (janela 01/12/2026 a 15/12/2026).
+---
 
-## How CoinGecko API is used
-Consome /onchain/networks/solana/trending_pools, /onchain/networks/solana/new_pools e /onchain/simple/networks/solana/token_price/{addrs} via plano Analyst.
+## English
 
-## How Solana is used
-Consulta pools e tokens nativos da rede Solana (/onchain/networks/solana/...) e exibe metricas de liquidez, volume e sobrevivencia por endereco SPL.
+### Overview
+Analytics dashboard tracking token survival (7/30 days) and narrative rotation (AI, DePIN, RWA, Payments) on Solana.
 
-## Setup local
+### What is new since Dec 1, 2026
+- Built from scratch for the Long Tail Solana Hackathon (Dec 1 – Dec 15, 2026).
+- Trilingual interface (**English / Español / Português Brasileiro**).
+
+### How CoinGecko API is used
+- Consumes CoinGecko Pro/Analyst On-Chain API (`/onchain/networks/solana/...`) via server-side route handler with `x-cg-pro-api-key` stored strictly in environment variables.
+
+### How Solana is used
+- Queries live Solana SPL tokens, DEX pools, and on-chain metrics.
+
+### Setup
+1. Copy `.env.example` to `.env.local` and set `COINGECKO_API_KEY`.
+2. Run `npm install` and `npm run dev`.
+
+---
+
+## Español
+
+### Descripción
+Panel analítico que rastrea la supervivencia de tokens (7/30 días) y rotación de narrativas (AI, DePIN, RWA, Payments) en Solana.
+
+### Novedades desde el 01/12/2026
+- Desarrollado íntegramente para el Hackathon Long Tail de Solana (01/12 – 15/12/2026).
+- Interfaz trilingüe (**English / Español / Português Brasileiro**).
+
+### Cómo se usa la API de CoinGecko
+- Consume la API On-Chain de CoinGecko (`/onchain/networks/solana/...`) desde el servidor usando `x-cg-pro-api-key` en variables de entorno.
+
+### Cómo se usa Solana
+- Consulta tokens SPL, pools DEX y métricas on-chain de la red Solana.
+
+### Instalación
+1. Copia `.env.example` a `.env.local` y configura `COINGECKO_API_KEY`.
+2. Ejecuta `npm install` y `npm run dev`.
+
+---
+
+## Português Brasileiro
+
+### Descrição
+Painel analítico que rastreia a sobrevivência de tokens (7/30 dias) e rotação de narrativas (AI, DePIN, RWA, Payments) na Solana.
+
+### O que é novo desde 01/12/2026
+- Criado integralmente para o Hackathon Long Tail na Solana (01/12 – 15/12/2026).
+- Interface trilíngue (**English / Español / Português Brasileiro**).
+
+### Como a CoinGecko API é usada
+- Consome os endpoints On-Chain da CoinGecko (`/onchain/networks/solana/...`) no servidor com `x-cg-pro-api-key` protegida em variável de ambiente.
+
+### Como a Solana é usada
+- Consulta tokens SPL, pools DEX e métricas on-chain reais da rede Solana.
+
+### Configuração
 1. Copie `.env.example` para `.env.local` e preencha `COINGECKO_API_KEY`.
-2. Instale dependencias: `npm install`
-3. Rode localmente: `npm run dev`
+2. Execute `npm install` e `npm run dev`.
